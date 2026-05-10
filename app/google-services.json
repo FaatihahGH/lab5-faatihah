@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231680800737",
+    "project_id": "lab5-faatihah",
+    "storage_bucket": "lab5-faatihah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231680800737:android:1194f0cb9afd58a87fc4a0",
+        "android_client_info": {
+          "package_name": "com.example.lab5_faatihah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0i2Teg2W0jPaF9_lfdQyhazwiB4q8W0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
